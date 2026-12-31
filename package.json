@@ -1,0 +1,1 @@
+{"description":"杂乱房间大收纳 demo — single-file HTML served by a tiny Node server","engines":{"node":">=20"},"main":"server.js","name":"messy-room-demo","scripts":{"start":"node server.js"},"version":"1.0.0"}
